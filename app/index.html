@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Company Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="env-config.js"></script>
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <header class="header">
+        <div class="brand">
+            <div class="logo">C</div>
+            <div>
+                <h2>Company Portal</h2>
+                <p>Infrastructure Management</p>
+            </div>
+        </div>
+
+        <div class="header-right">
+            <span class="connection-status">
+                <span class="dot"></span>
+                System Online
+            </span>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <div>
+                <p class="subtitle">COMPANY MANAGEMENT SYSTEM</p>
+                <h1>Environment Dashboard</h1>
+                <p class="description">
+                    Monitor your application deployment and environment status.
+                </p>
+            </div>
+
+            <div class="environment-badge" id="environmentBadge">
+                DEVELOPMENT
+            </div>
+        </section>
+
+        <section class="overview">
+
+            <div class="card">
+                <p class="card-label">Environment</p>
+                <h2 id="environmentName">Development</h2>
+                <p class="card-info">Deployment environment</p>
+            </div>
+
+            <div class="card">
+                <p class="card-label">Application Version</p>
+                <h2 id="appVersion">v1.0.0</h2>
+                <p class="card-info">Current application version</p>
+            </div>
+
+            <div class="card">
+                <p class="card-label">Application Status</p>
+                <h2 class="status-text" id="appStatus">Running</h2>
+                <p class="card-info">Frontend availability</p>
+            </div>
+
+            <div class="card">
+                <p class="card-label">Assigned Team</p>
+                <h2 id="teamName">Development Team</h2>
+                <p class="card-info">Environment ownership</p>
+            </div>
+
+        </section>
+
+        <section class="content-grid">
+
+            <div class="panel">
+                <h2>Deployment Information</h2>
+
+                <div class="info-row">
+                    <span>Application</span>
+                    <strong>Company Dashboard</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Environment</span>
+                    <strong id="deploymentEnvironment">Development</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Container</span>
+                    <strong>Nginx</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Application Type</span>
+                    <strong>Frontend Only</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Deployment Status</span>
+                    <strong class="success-text">Active</strong>
+                </div>
+            </div>
+
+            <div class="panel">
+                <h2>Environment Health</h2>
+
+                <div class="health-indicator">
+                    <div class="health-icon">✓</div>
+                    <div>
+                        <h3>All Systems Operational</h3>
+                        <p>Frontend application is available.</p>
+                    </div>
+                </div>
+
+                <div class="info-row">
+                    <span>Frontend</span>
+                    <strong class="success-text">Healthy</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Web Server</span>
+                    <strong class="success-text">Nginx</strong>
+                </div>
+
+                <div class="info-row">
+                    <span>Environment</span>
+                    <strong id="healthEnvironment">Development</strong>
+                </div>
+            </div>
+
+        </section>
+
+        <footer>
+            <p>
+                Company Dashboard |
+                <span id="footerEnvironment">Development</span>
+            </p>
+            <p>Powered by Kubernetes Practice Project</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
